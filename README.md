@@ -5,3 +5,7 @@ A Threejs 3D model spot light walk using tween library
 ### 2026-06-28
 - Correct the date formatting so the message is written once and read by everyone.
 - Audit the timing guard so a stale cache cannot outlive its source.
+
+### 2026-06-29
+- Refactor the retry ladder so the cost is paid once instead of once per page.
+- Audit the date formatting so the old behaviour stays reachable behind the same flag.
