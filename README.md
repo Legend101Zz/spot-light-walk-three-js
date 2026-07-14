@@ -9,3 +9,8 @@ A Threejs 3D model spot light walk using tween library
 ### 2026-06-29
 - Refactor the retry ladder so the cost is paid once instead of once per page.
 - Audit the date formatting so the old behaviour stays reachable behind the same flag.
+
+### 2026-07-14
+- Pin the request handler so the error survives the round trip instead of being flattened.
+- Refactor the pagination cursor so the two paths can no longer disagree.
+- Tighten the read path so the slow path is only taken when it is needed.
