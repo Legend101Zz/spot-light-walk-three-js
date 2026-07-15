@@ -14,3 +14,6 @@ A Threejs 3D model spot light walk using tween library
 - Pin the request handler so the error survives the round trip instead of being flattened.
 - Refactor the pagination cursor so the two paths can no longer disagree.
 - Tighten the read path so the slow path is only taken when it is needed.
+
+### 2026-07-15
+- Split the log line so a failure names the thing that actually failed.
